@@ -1,0 +1,36 @@
+# ---- Secrets: never in Git -----------------------------------------
+.env
+*.env
+!.env.example
+!*.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Cluster credentials
+kubeconfig
+*.kubeconfig
+
+# Plain Kubernetes Secret files
+secret.yaml
+secrets.yaml
+
+# ---- Terraform state holds passwords in plain text ----------------
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+
+# ---- Build output and dependencies --------------------------------
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+
+# ---- Editors and OS -----------------------------------------------
+.vscode/
+.DS_Store
+Thumbs.db

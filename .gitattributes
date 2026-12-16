@@ -1,0 +1,10 @@
+# Store text with LF line endings, whatever the operating system.
+# Files copied into Linux containers break with Windows (CRLF) endings.
+* text=auto eol=lf
+
+# Windows scripts keep Windows line endings.
+*.ps1 text eol=crlf
+
+# Images are binary, never text.
+*.png binary
+*.jpg binary
